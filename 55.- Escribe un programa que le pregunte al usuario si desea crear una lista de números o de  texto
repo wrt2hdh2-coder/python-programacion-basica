@@ -1,0 +1,43 @@
+tipo = input("¿Lista de numeros o texto?: ").lower()
+lista = []
+
+while True:
+    print("\n1.Agregar 2.Eliminar 3.Ordenar 4.Nueva ordenada 5.Buscar 6.Est 7.Salir")
+    op = input("Opción: ")
+
+    if op == "1":
+        v = input("Valor: ")
+        if tipo == "numeros": v = float(v)
+        lista.append(v)
+
+    elif op == "2":
+        sub = input("indice/valor: ")
+        if sub == "indice":
+            lista.pop(int(input("Índice: ")))
+        else:
+            v = input("Valor: ")
+            if tipo == "numeros": v = float(v)
+            if v in lista: lista.remove(v)
+
+    elif op == "3":
+        lista.sort()
+        print(lista)
+
+    elif op == "4":
+        print(sorted(lista))
+
+    elif op == "5":
+        v = input("Buscar: ")
+        if tipo == "numeros": v = float(v)
+        for i in range(len(lista)):
+            if lista[i] == v:
+                print("Índice:", i)
+
+    elif op == "6" and tipo == "numeros" and lista:
+        print("Max:", max(lista))
+        print("Min:", min(lista))
+        print("Suma:", sum(lista))
+        print("Prom:", sum(lista)/len(lista))
+
+    elif op == "7":
+        break

@@ -1,0 +1,21 @@
+n = int(input("¿Cuántos productos?: "))
+
+nombres = []
+claves = []
+cantidades = []
+
+for i in range(n):
+    nombres.append(input("Nombre: "))
+    claves.append(input("Clave: "))
+    cantidades.append(int(input("Cantidad: ")))
+
+productos = {}
+
+for i in range(n):
+    productos[i] = {
+        "Nombre": nombres[i],
+        "Clave": claves[i],
+        "Cantidad": cantidades[i]
+    }
+
+print(productos)

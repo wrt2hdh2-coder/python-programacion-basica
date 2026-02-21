@@ -1,0 +1,8 @@
+numeros = []
+
+for i in range(10):
+    n = float(input(f"Ingrese el dato {i+1}: "))
+    numeros.append(n)
+
+for n in numeros:
+    print(n**2)

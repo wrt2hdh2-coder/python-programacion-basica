@@ -1,0 +1,13 @@
+n = int(input("¿Cuántas materias?: "))
+
+for i in range(n):
+    nombre = input("Nombre de la materia: ")
+    calificaciones = []
+    cantidad = int(input(f"¿Cuántas calificaciones para {nombre}?: "))
+    
+    for j in range(cantidad):
+        cal = float(input("Calificación: "))
+        calificaciones.append(cal)
+    
+    promedio = sum(calificaciones) / len(calificaciones)
+    print(f"{nombre} - Promedio: {promedio}")

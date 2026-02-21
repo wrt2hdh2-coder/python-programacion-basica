@@ -1,0 +1,18 @@
+lista = []
+
+n = int(input("¿Cuántos números?: "))
+
+for i in range(n):
+    lista.append(int(input("Número: ")))
+
+valor = int(input("Valor a buscar: "))
+
+encontrado = False
+
+for i in range(len(lista)):
+    if lista[i] == valor:
+        print("Encontrado en índice:", i)
+        encontrado = True
+
+if not encontrado:
+    print("No se encontró")

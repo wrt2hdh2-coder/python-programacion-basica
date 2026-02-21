@@ -1,0 +1,12 @@
+productos = []
+precios = []
+ventas = []
+
+for i in range(5):
+    productos.append(input("Producto: "))
+    precios.append(float(input("Precio: ")))
+    ventas.append(int(input("Ventas: ")))
+
+for i in range(5):
+    ingreso = precios[i] * ventas[i]
+    print(productos[i], precios[i], ventas[i], ingreso)

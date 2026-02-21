@@ -1,0 +1,21 @@
+n = int(input("¿Cuántos productos?: "))
+
+nombres = []
+claves = []
+cantidades = []
+
+for i in range(n):
+    print(f"\nProducto {i}")
+    nombres.append(input("Nombre: "))
+    claves.append(input("Clave: "))
+    cantidades.append(int(input("Cantidad: ")))
+
+indice = int(input("\nÍndice a buscar: "))
+
+if 0 <= indice < n:
+    print("\nInformación del producto:")
+    print("Nombre:", nombres[indice])
+    print("Clave:", claves[indice])
+    print("Cantidad:", cantidades[indice])
+else:
+    print("Índice fuera de rango.")

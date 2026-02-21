@@ -1,0 +1,14 @@
+n = int(input("¿Cuántos trabajadores?: "))
+
+nombres = []
+asistencia = []
+
+for i in range(n):
+    nombres.append(input("Nombre: "))
+    asistencia.append(int(input("0 = No asistió, 1 = Sí asistió: ")))
+
+for i in range(n):
+    if asistencia[i] == 1:
+        print(f"{nombres[i]} asistió a trabajar")
+    else:
+        print(f"{nombres[i]} no asistió a trabajar")

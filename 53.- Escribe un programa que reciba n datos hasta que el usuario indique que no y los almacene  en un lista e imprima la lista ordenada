@@ -1,0 +1,10 @@
+datos = []
+
+while True:
+    datos.append(input("Ingrese dato: "))
+    op = input("¿Desea continuar? (si/no): ")
+    if op == "no":
+        break
+
+datos.sort()
+print(datos)

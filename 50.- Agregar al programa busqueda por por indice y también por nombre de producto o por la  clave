@@ -1,0 +1,35 @@
+n = int(input("¿Cuántos productos?: "))
+
+productos = {}
+
+for i in range(n):
+    nombre = input("Nombre: ")
+    clave = input("Clave: ")
+    cantidad = int(input("Cantidad: "))
+
+    productos[i] = {
+        "Nombre": nombre,
+        "Clave": clave,
+        "Cantidad": cantidad
+    }
+
+op = input("\nBuscar por (indice/nombre/clave): ")
+
+if op == "indice":
+    i = int(input("Índice: "))
+    if i in productos:
+        print(productos[i])
+    else:
+        print("No existe ese índice")
+
+elif op == "nombre":
+    nombre = input("Nombre: ")
+    for p in productos.values():
+        if p["Nombre"] == nombre:
+            print(p)
+
+elif op == "clave":
+    clave = input("Clave: ")
+    for p in productos.values():
+        if p["Clave"] == clave:
+            print(p)
